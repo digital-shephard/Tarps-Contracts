@@ -1,0 +1,219 @@
+{
+  "network": "base",
+  "chainId": "8453",
+  "deployer": "0xe054b6905b5Adb2E39B0405Cec9f08b1cAF4f9A6",
+  "startedAt": "2026-03-06T20:41:19.130Z",
+  "completedAt": "2026-03-06T20:50:01.249Z",
+  "config": {
+    "usdc": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "uniswapV3Factory": "0x33128a8fC17869897dcE68Ed026d694621f6FDfD",
+    "uniswapV3PositionManager": "0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1",
+    "uniswapV3SwapRouter": "0x2626664c2603336E57B271c5C0b26F421741e481",
+    "platformTreasury": "0xe054b6905b5Adb2E39B0405Cec9f08b1cAF4f9A6",
+    "tarpsToken": "0x0000000000000000000000000000000000000000",
+    "uniswapV2Factory": "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6",
+    "uniswapV2Router": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24"
+  },
+  "steps": {
+    "deployOracle": {
+      "status": "completed",
+      "address": "0xF603712bd009BfA8957237924B774d3895A4c446",
+      "txHash": "0x4673702b998905f056b2ece266a6df6546738778c82b732787e861170618bc79",
+      "completedAt": "2026-03-06T20:41:21.618Z",
+      "implAddress": "0xF3130be64fc21C5Ef13974af858451b4baE30406"
+    },
+    "deployTreasury": {
+      "status": "completed",
+      "address": "0x2F5e90b561D7e634819a5CC14ce2F3abd98cf5E4",
+      "txHash": "0xf50a1a13e30802365b834e64cb5f94d76456575aae8ada890b88e3a9afc4b0d3",
+      "completedAt": "2026-03-06T20:41:26.963Z",
+      "implAddress": "0xE4FDFC24ffE81eeAFEC04B88d00cD8ee65159b40"
+    },
+    "deployBettingImpl": {
+      "status": "completed",
+      "address": "0x744Cc208702F857C4a037365a677758b06627DFe",
+      "txHash": "0x1a09d13b780ba99c3dd9104201fe762dc7407dbf25464a19c5fbe79c1964d937",
+      "completedAt": "2026-03-06T20:41:28.908Z"
+    },
+    "deployBettingFactory": {
+      "status": "completed",
+      "address": "0x66ac3a0d8E2526F9Ef23818d854c2EF481Ecce78",
+      "txHash": "0x619b41ec81481d30b7dde9570c5f7dd6dc6d64b99dbef11eeb4c5eaa1d8f93b5",
+      "completedAt": "2026-03-06T20:41:30.406Z"
+    },
+    "approveBettingImpl": {
+      "status": "completed",
+      "address": null,
+      "txHash": "0x00c3a5efc92aef7a8be85a8c3b7311d34cce1f2441c2a182a83aff43d7f1b3c0",
+      "completedAt": "2026-03-06T20:42:47.682Z"
+    },
+    "deployBettingProxy": {
+      "status": "completed",
+      "address": "0xb03528AC018021725cDF4082182dca7D8988D44b",
+      "txHash": "0xe1d4086ceeaaaf2d0a4d9d211d1f1315b8475094e8c8d09098b27e01dab72947",
+      "completedAt": "2026-03-06T20:42:50.269Z"
+    },
+    "deployLauncher": {
+      "address": "0x28bF704B1BA76067E1A8B7524033845E72c9F322",
+      "tx": "0x9f78b9023326448a6ccd7b45a57c3050286d7b204d358dcaca6cd46551674ea2"
+    },
+    "deployTokenFactory": {
+      "status": "completed",
+      "address": "0xA09412bE924DB30f3b7f782215eE47eC15db4bcB",
+      "txHash": "0x38cda42a0a55ae5495a37a41eae1951633644f57e9db590b6878bf84d1ce8ae6",
+      "completedAt": "2026-03-06T20:49:44.644Z",
+      "implAddress": "0xC976337989B8c5Cb67074885CF7970d17843D7FC",
+      "impl": "0xf9E59f930C2f2426C628330cd325A10Af03A374A"
+    },
+    "setLauncherFactory": {
+      "status": "completed",
+      "address": null,
+      "txHash": "0xfb46e96ffb5e69ee3507ca2744da0238e60f65ecdb4eadb1c8a8e489dc044cd2",
+      "completedAt": "2026-03-06T20:49:46.343Z"
+    },
+    "deployRegistry": {
+      "status": "completed",
+      "address": "0x0024763019f1F36a8C85BFb8582e8e0186d621A0",
+      "txHash": "0x3064c47eff703dd867be37d33dd31970853b5cc321f56eeb1eec9cd884d2166f",
+      "completedAt": "2026-03-06T20:49:50.100Z",
+      "implAddress": "0x8CCE079a2276E916BD32FD4505406746F4dc4239"
+    },
+    "grantRegistryRoleInFactory": {
+      "status": "completed",
+      "address": null,
+      "txHash": "0x35273ac6bbcb4523b3f1f380dcfc9e5519b29717f773c9bb694361d4fb48e914",
+      "completedAt": "2026-03-06T20:49:51.595Z"
+    },
+    "grantTreasuryAdminToFactory": {
+      "status": "completed",
+      "address": null,
+      "txHash": "0x32818d3e338277e85f1b315c93bb37c7304ee2581ae1a89d4571246a15b0b6a8",
+      "completedAt": "2026-03-06T20:49:55.491Z"
+    },
+    "grantDistributorToBettingProxy": {
+      "status": "completed",
+      "address": null,
+      "txHash": "0x866842b4aae0bbe1d5e6554255dd17df0bedc01790ed7ad0874ad07155ca2316",
+      "completedAt": "2026-03-06T20:49:57.275Z"
+    },
+    "grantDistributorToFactory": {
+      "status": "completed",
+      "address": null,
+      "txHash": "0x05d4ac4ab8c9f38506e79f21e466e186dd59a5fa4a6a93a84e83008f96580f8d",
+      "completedAt": "2026-03-06T20:49:58.852Z"
+    },
+    "grantBettingAdminToFactory": {
+      "status": "completed",
+      "address": null,
+      "txHash": "0xccb9230269d008cb814fe10b51050f8e931401192ae755fc82d70c28e34ffc67",
+      "completedAt": "2026-03-06T20:50:01.249Z"
+    },
+    "upgradeBetting": {
+      "status": "completed",
+      "implAddress": "0xdCAe7c628D278F1edB796efCe5A3B2D32B7143dA",
+      "completedAt": "2026-03-08T16:12:31.644Z"
+    },
+    "deployPriceOracle": {
+      "address": "0x4775c927C9651181f91ebCAdD61bF0b56D9B886f",
+      "tx": "0x39e7baddd13e7024cb25829377b45f44a6a75467ee2288bca435d03a0fc20798"
+    },
+    "deployBetting": {
+      "address": "0xb03528AC018021725cDF4082182dca7D8988D44b",
+      "impl": "0x4ee08C35511085Cae0f4529C140EB422003A3c48"
+    }
+  },
+  "testTokens": {
+    "token3": {
+      "token": "0x7feA147Dda3c0bbc2cB682b68302eB33Ee1C0Ea7",
+      "perpEngine": "0x49B05095F2E5B84A60b7443c4DC288E1f95196da",
+      "pool": "0x1fcC6D690063D2696C68e86f93d5061cFce641f2",
+      "deployTx": "0x08cba3b2a5aff0c725568ba89b7ffdedd888a3fdc211e2849d68c8dc5c52a8d8"
+    },
+    "ngmi": {
+      "token": "0xBbc32952dd91F96a5666cf4801434ecE9646C5fF",
+      "perpEngine": "0xE01285feD08EB9a8F56EBa4328720ee5945AC409",
+      "launchTx": "0x0e6ace765435fc06eb2cb47645b8bfdcd177e936ecdea621f8d84c6ccda461ff"
+    },
+    "rekt": {
+      "token": "0x232b46082c0226029DCE7A1233D0d65b34fFCdB6",
+      "perpEngine": "0xF33768F6079395A5824a182C2944D9096D82a77A",
+      "launchTx": "0x8a43e19b7f808102d992be36ee1133a80069a0ee842765db6cf5aea492a88ebc",
+      "note": "Fixed TarpsToken sell tax — V3 compatible"
+    },
+    "dump": {
+      "token": "0x8D3aBDc309cE2bE0A31551705901fe048b2ca891",
+      "perpEngine": "0xB6c46FD493628d1f288e28f748b7aC2cad7A7aA9",
+      "pair": "0x81fa49880220e952cbc995b9Fb0B2D66A05Fd807",
+      "launchTx": "0x6f0ecb03ec5514419672b06966d7b73393345f36b421c5193d5b5a121577b1d5",
+      "buyTx": "0x3208d460d65193991128b2452ed277833b0adcb387b78871678f2fab5adca4d8",
+      "sellTx": "0x03e3baaa3a40ffdb9194bec2331dd3c579ec356d98b6f2584af27c5888659034",
+      "name": "Sir Dumps-A-Lot",
+      "symbol": "DUMP",
+      "verification": {
+        "token": {
+          "address": "0x8D3aBDc309cE2bE0A31551705901fe048b2ca891",
+          "contract": "contracts/TarpsToken.sol:TarpsToken",
+          "constructorArguments": [
+            "Sir Dumps-A-Lot",
+            "DUMP",
+            "1000000000000000000000000000",
+            "0x2F5e90b561D7e634819a5CC14ce2F3abd98cf5E4",
+            "0x0000000000000000000000000000000000000000",
+            "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24"
+          ]
+        },
+        "perpEngine": {
+          "address": "0xB6c46FD493628d1f288e28f748b7aC2cad7A7aA9",
+          "contract": "contracts/TarpsPerpEngine.sol:TarpsPerpEngine",
+          "constructorArguments": [
+            "0x8D3aBDc309cE2bE0A31551705901fe048b2ca891",
+            "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "0x2F5e90b561D7e634819a5CC14ce2F3abd98cf5E4",
+            "0x4775c927C9651181f91ebCAdD61bF0b56D9B886f",
+            "0x81fa49880220e952cbc995b9Fb0B2D66A05Fd807",
+            "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24"
+          ]
+        },
+        "recordedAt": "2026-03-09T14:47:15.963Z"
+      }
+    }
+  },
+  "launchedTokens": {
+    "0x8d3abdc309ce2be0a31551705901fe048b2ca891": {
+      "token": "0x8D3aBDc309cE2bE0A31551705901fe048b2ca891",
+      "perpEngine": "0xB6c46FD493628d1f288e28f748b7aC2cad7A7aA9",
+      "pair": "0x81fa49880220e952cbc995b9Fb0B2D66A05Fd807",
+      "name": "Sir Dumps-A-Lot",
+      "symbol": "DUMP",
+      "verification": {
+        "token": {
+          "address": "0x8D3aBDc309cE2bE0A31551705901fe048b2ca891",
+          "contract": "contracts/TarpsToken.sol:TarpsToken",
+          "constructorArguments": [
+            "Sir Dumps-A-Lot",
+            "DUMP",
+            "1000000000000000000000000000",
+            "0x2F5e90b561D7e634819a5CC14ce2F3abd98cf5E4",
+            "0x0000000000000000000000000000000000000000",
+            "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24"
+          ]
+        },
+        "perpEngine": {
+          "address": "0xB6c46FD493628d1f288e28f748b7aC2cad7A7aA9",
+          "contract": "contracts/TarpsPerpEngine.sol:TarpsPerpEngine",
+          "constructorArguments": [
+            "0x8D3aBDc309cE2bE0A31551705901fe048b2ca891",
+            "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "0x2F5e90b561D7e634819a5CC14ce2F3abd98cf5E4",
+            "0x4775c927C9651181f91ebCAdD61bF0b56D9B886f",
+            "0x81fa49880220e952cbc995b9Fb0B2D66A05Fd807",
+            "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24"
+          ]
+        },
+        "recordedAt": "2026-03-09T14:47:15.963Z"
+      }
+    }
+  }
+}
